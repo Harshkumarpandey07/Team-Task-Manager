@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VeyraFlow | Team Collaborative Work OS
 
 
@@ -75,3 +76,6 @@ With the rise of remote work and distributed teams, there is a growing need for 
     
 - **Database:**
     - MongoDB for efficient and scalable data storage.
+=======
+# Team-Task-Manager
+>>>>>>> 870fd878dc09a07118e8c15e685e2b16f1c50f75
